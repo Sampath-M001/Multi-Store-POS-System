@@ -57,7 +57,8 @@ export default function Login() {
           New business? <Link to="/signup" className="font-medium text-brand-600">Create your store</Link>
         </p>
         <div className="mt-6 rounded-lg bg-slate-50 p-3">
-          <p className="mb-2 text-xs font-medium text-slate-500">Demo accounts (password: password123)</p>
+          <p className="mb-1 text-xs font-medium text-slate-500">Demo accounts (password: password123)</p>
+          <p className="mb-2 text-[11px] text-slate-400">Click a role to fill the form, then Sign in. On the free live demo the first sign-in can take up to a minute while the server wakes up.</p>
           <div className="grid grid-cols-2 gap-2">
             {DEMO.map(([label, email]) => (
               <button key={email} type="button" className="btn-outline px-2 py-1 text-xs"
