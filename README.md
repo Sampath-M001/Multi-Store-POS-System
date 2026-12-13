@@ -7,6 +7,20 @@ staff, customers and sales reports, and nobody can see another store's data.
 **Tech stack:** Java 17 · Spring Boot 3 · Spring Security + JWT · Spring Data JPA (Hibernate) · MySQL ·
 React 18 · Redux Toolkit · React Router · Axios · Tailwind CSS · Recharts
 
+## 🔴 Live demo
+
+**Try it here: https://sampath-pos-demo.onrender.com** (nothing to install)
+
+| Role | Email | Password |
+|---|---|---|
+| Store Admin (owner) | owner@pos.com | password123 |
+| Branch Manager | manager@pos.com | password123 |
+| Cashier | cashier@pos.com | password123 |
+| Platform Admin | admin@pos.com | password123 |
+
+> Hosted on a free server: if nobody has used it for a while, the first load can take about a minute while it wakes up.
+> The demo uses an in-memory database that resets on every restart, so feel free to try anything.
+
 ![POS terminal](docs/screenshots/pos-terminal.png)
 
 ---
